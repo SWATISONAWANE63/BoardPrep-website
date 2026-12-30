@@ -1,0 +1,44 @@
+{
+  "boards": [
+    { "id": "msb", "name": "Maharashtra State Board", "short": "Maharashtra" },
+    { "id": "cbse", "name": "CBSE", "short": "CBSE" }
+  ],
+  "classes": [
+    { "id": 10, "name": "Class 10", "note": "SSC / Secondary" },
+    { "id": 12, "name": "Class 12", "note": "HSC / Senior Secondary" }
+  ],
+  "subjects": {
+    "10": ["Mathematics", "Science", "English", "Marathi", "Hindi", "Social Science"],
+    "12": ["Physics", "Chemistry", "Mathematics", "Biology", "English", "Accountancy", "Economics", "Business Studies", "History", "Political Science", "Computer Science"]
+  },
+  "papers": [
+    { "id": "p1", "boardId": "msb", "classId": 10, "subject": "Mathematics", "year": 2025, "medium": "English" },
+    { "id": "p2", "boardId": "msb", "classId": 10, "subject": "Science", "year": 2024, "medium": "English" },
+    { "id": "p3", "boardId": "msb", "classId": 10, "subject": "English", "year": 2024, "medium": "English" },
+    { "id": "p4", "boardId": "msb", "classId": 12, "subject": "Physics", "year": 2025, "medium": "English" },
+    { "id": "p5", "boardId": "msb", "classId": 12, "subject": "Accountancy", "year": 2024, "medium": "English" },
+    { "id": "p6", "boardId": "msb", "classId": 12, "subject": "Chemistry", "year": 2023, "medium": "English" },
+    { "id": "p7", "boardId": "cbse", "classId": 10, "subject": "Mathematics", "year": 2025, "medium": "English" },
+    { "id": "p8", "boardId": "cbse", "classId": 10, "subject": "Social Science", "year": 2024, "medium": "English" },
+    { "id": "p9", "boardId": "cbse", "classId": 10, "subject": "Science", "year": 2023, "medium": "English" },
+    { "id": "p10", "boardId": "cbse", "classId": 12, "subject": "Physics", "year": 2025, "medium": "English" },
+    { "id": "p11", "boardId": "cbse", "classId": 12, "subject": "Biology", "year": 2024, "medium": "English" },
+    { "id": "p12", "boardId": "cbse", "classId": 12, "subject": "Economics", "year": 2024, "medium": "English" }
+  ],
+  "materials": [
+    { "id": "m1", "boardId": "msb", "classId": 10, "subject": "Mathematics", "chapter": "Quadratic Equations", "type": "Formula sheet", "description": "Key formulas and the discriminant at a glance." },
+    { "id": "m2", "boardId": "msb", "classId": 10, "subject": "Science", "chapter": "Gravitation", "type": "Chapter notes", "description": "Short notes on the main ideas of the chapter." },
+    { "id": "m3", "boardId": "msb", "classId": 12, "subject": "Physics", "chapter": "Rotational Dynamics", "type": "Revision notes", "description": "A quick recap to read before a test." },
+    { "id": "m4", "boardId": "msb", "classId": 12, "subject": "Chemistry", "chapter": "Solid State", "type": "Important questions", "description": "Practice questions grouped for revision." },
+    { "id": "m5", "boardId": "cbse", "classId": 10, "subject": "Science", "chapter": "Electricity", "type": "Formula sheet", "description": "Ohm's law, power and resistance formulas." },
+    { "id": "m6", "boardId": "cbse", "classId": 10, "subject": "Mathematics", "chapter": "Real Numbers", "type": "Important questions", "description": "Practice questions on core concepts." },
+    { "id": "m7", "boardId": "cbse", "classId": 12, "subject": "Physics", "chapter": "Current Electricity", "type": "Chapter notes", "description": "Definitions and laws in simple language." },
+    { "id": "m8", "boardId": "cbse", "classId": 12, "subject": "Biology", "chapter": "Principles of Inheritance", "type": "Revision notes", "description": "Terms and crosses summarised for revision." }
+  ],
+  "mockTests": [
+    { "id": "t1", "classId": 10, "subject": "Mathematics", "questions": 10, "minutes": 15, "sample": { "question": "What are the roots of x² − 5x + 6 = 0?", "options": ["1 and 6", "2 and 3", "−2 and −3", "5 and 6"], "answer": 1 } },
+    { "id": "t2", "classId": 10, "subject": "Science", "questions": 10, "minutes": 15, "sample": { "question": "What is the SI unit of electric current?", "options": ["Volt", "Ohm", "Ampere", "Watt"], "answer": 2 } },
+    { "id": "t3", "classId": 12, "subject": "Physics", "questions": 10, "minutes": 20, "sample": { "question": "Which quantity is a vector?", "options": ["Work", "Torque", "Power", "Energy"], "answer": 1 } },
+    { "id": "t4", "classId": 12, "subject": "Chemistry", "questions": 10, "minutes": 20, "sample": { "question": "What is the coordination number in a face-centred cubic lattice?", "options": ["12", "8", "6", "4"], "answer": 0 } }
+  ]
+}

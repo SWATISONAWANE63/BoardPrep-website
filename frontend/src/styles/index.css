@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+
+/* Design system: change these values to re-theme the whole site. */
+@theme {
+  --font-sans: 'Plus Jakarta Sans Variable', system-ui, sans-serif;
+  --color-brand-50: #eef2ff;
+  --color-brand-100: #e0e7ff;
+  --color-brand-600: #4f46e5;
+  --color-brand-700: #4338ca;
+  --color-accent-600: #7c3aed;
+  --color-ink: #0f172a;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-slate-50 font-sans text-ink antialiased; }
+  section[id] { scroll-margin-top: 5rem; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--color-accent-600); outline-offset: 2px; }
+}
+
+/* Base button, reused by the two button styles below. */
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold transition;
+}
+
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
+  .card { @apply rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:shadow-lg; }
+  .btn-primary { @apply btn bg-gradient-to-r from-blue-600 to-accent-600 text-white shadow-md hover:shadow-lg hover:brightness-110; }
+  .btn-outline { @apply btn border border-slate-300 bg-white text-ink hover:border-brand-600 hover:text-brand-700; }
+  .badge { @apply inline-block rounded-full bg-brand-50 px-2.5 py-1 text-xs font-semibold text-brand-700; }
+  .badge-demo { @apply inline-block rounded-full bg-amber-100 px-2.5 py-1 text-xs font-bold text-amber-800; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
